@@ -1,0 +1,10 @@
+django>=5.2
+djangorestframework
+python-dotenv
+psycopg[binary]
+requests
+beautifulsoup4
+dateparser
+pytz
+selenium
+webdriver-manager
